@@ -1,0 +1,26 @@
+.card-text {
+    color: green;
+    font-weight: 800;
+}
+
+.card-title {
+    font-weight: 900;
+}
+
+.product-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.discount-price {
+    color: #e74c3c;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
